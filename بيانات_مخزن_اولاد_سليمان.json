@@ -1,0 +1,108 @@
+{
+  "products": [
+    {
+      "id": "st-1",
+      "category": "حديد تسليح",
+      "name": "حديد عز - أطوال (10 / 12 / 16 مم)",
+      "stockTons": 35.5,
+      "pricePerTon": 38500
+    },
+    {
+      "id": "st-2",
+      "category": "حديد تسليح",
+      "name": "حديد السويس للصلب",
+      "stockTons": 22,
+      "pricePerTon": 38200
+    },
+    {
+      "id": "st-3",
+      "category": "حديد تسليح",
+      "name": "حديد المصريين",
+      "stockTons": 18.5,
+      "pricePerTon": 38000
+    },
+    {
+      "id": "st-4",
+      "category": "حديد تسليح",
+      "name": "حديد بشاي",
+      "stockTons": 15,
+      "pricePerTon": 38300
+    },
+    {
+      "id": "st-5",
+      "category": "حديد تسليح",
+      "name": "حديد الجارحي",
+      "stockTons": 12,
+      "pricePerTon": 37800
+    },
+    {
+      "id": "cm-1",
+      "category": "أسمنت رمادي",
+      "name": "أسمنت السويدي (بورتلاندي)",
+      "stockTons": 40,
+      "pricePerTon": 3150
+    },
+    {
+      "id": "cm-2",
+      "category": "أسمنت رمادي",
+      "name": "أسمنت الممتاز (السويس للأسمنت)",
+      "stockTons": 30,
+      "pricePerTon": 3100
+    },
+    {
+      "id": "cm-3",
+      "category": "أسمنت رمادي",
+      "name": "أسمنت المسلح (لافارج)",
+      "stockTons": 28,
+      "pricePerTon": 3120
+    },
+    {
+      "id": "cm-4",
+      "category": "أسمنت رمادي",
+      "name": "أسمنت العسكري (بني سويف)",
+      "stockTons": 25,
+      "pricePerTon": 3000
+    },
+    {
+      "id": "cm-5",
+      "category": "أسمنت رمادي",
+      "name": "أسمنت حلوان",
+      "stockTons": 20,
+      "pricePerTon": 3080
+    },
+    {
+      "id": "wc-1",
+      "category": "أسمنت أبيض",
+      "name": "أسمنت أبيض سيناء (العادة)",
+      "stockTons": 10,
+      "pricePerTon": 4300
+    },
+    {
+      "id": "wc-2",
+      "category": "أسمنت أبيض",
+      "name": "أسمنت أبيض رويال المنيا",
+      "stockTons": 8.5,
+      "pricePerTon": 4250
+    },
+    {
+      "id": "gy-1",
+      "category": "جبس ومواد بناء",
+      "name": "جبس سيناء (فاخر)",
+      "stockTons": 12,
+      "pricePerTon": 1650
+    },
+    {
+      "id": "gy-2",
+      "category": "جبس ومواد بناء",
+      "name": "جبس البلاح (الإسماعيلية)",
+      "stockTons": 9,
+      "pricePerTon": 1550
+    }
+  ],
+  "invoices": [],
+  "reservations": [],
+  "returns": [],
+  "customerLedger": [],
+  "transfers": [],
+  "nextInvoiceNum": 1001
+}
